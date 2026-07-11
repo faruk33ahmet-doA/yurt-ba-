@@ -1,0 +1,28 @@
+ERTUĞRULGAZI ÖĞRENCİ YURDU — SİTE KURULUM TALİMATI
+=====================================================
+
+DOSYA YAPISI:
+  index.html        → Ana site dosyası (tek sayfa)
+  images/
+    logo.jpg        → Yurt logosu
+    bina.webp       → Yurt bina fotoğrafı
+
+KURULUM:
+  1. Bu klasördeki tüm dosyaları (index.html + images/ klasörü)
+     sunucunun public_html (veya www) dizinine yükle.
+
+  2. Domain'i bu sunucuya yönlendir.
+
+  3. index.html doğrudan açılır, ek bir kurulum gerekmez.
+     (Düz HTML/CSS/JS — PHP, veritabanı, CMS yok.)
+
+NOT:
+  - images/ klasörü index.html ile aynı dizinde olmalı,
+    aksi halde logo ve bina görseli görünmez.
+  - SSL sertifikası (HTTPS) alınması tavsiye edilir.
+
+İLETİŞİM BİLGİLERİ (sitede mevcut):
+  Adres : 100. Yıl Mah. Armağan Gerçekçi Cad. No:4
+          Ertuğrulkent / Nilüfer · BURSA
+  Tel   : 0 507 306 90 01
+  E-posta: iletisim@ertugrulgaziogrenciyurdu.com
